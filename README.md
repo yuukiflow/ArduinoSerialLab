@@ -1,7 +1,7 @@
 # SerialTest Project - Serial Commands Reference
 
 This README documents the custom Serial commands implemented in the SerialTest Arduino project.
-
+![Alt text](img/image.JPEG)
 ## Available Commands
 
 ### Basic Commands
